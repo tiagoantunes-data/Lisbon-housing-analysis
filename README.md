@@ -109,7 +109,7 @@ lisbon-housing-analysis/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/lisbon-housing-analysis.git
+git clone https://github.com/tiagoantunes-data/lisbon-housing-analysis.git
 cd lisbon-housing-analysis
 ```
 
@@ -151,5 +151,4 @@ Open `notebooks/lisbon_housing_analysis.ipynb` and run all cells.
 **Tiago Antunes**
 Data Analytics Student
 
-[![GitHub](https://img.shields.io/badge/GitHub-tiagoantunes-181717?logo=github)](https://github.com/your-username)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin)](https://linkedin.com/in/your-profile)
+[![GitHub](https://img.shields.io/badge/GitHub-tiagoantunes--data-181717?logo=github)](https://github.com/tiagoantunes-data)
